@@ -28,4 +28,5 @@ dependencies = [
     "langchain-text-splitters>=1.1.2",
     "pillow>=12.2.0",
     "torchvision>=0.27.0",
+    "ipywidgets>=8.1.9",
 ]
